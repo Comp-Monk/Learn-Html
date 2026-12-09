@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Borders using png</title>
+    <style>
+        h2 {
+            border-width: 25px;
+            border-style: solid;
+            border-color: transparent;
+            border-image-source: url("borders.png");
+            border-image-slice: 90;
+            margin-left: auto;
+            text-align: center;
+            border-image-repeat: round;
+            border-image-width: 25px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Border Image demo</h1>
+    <img src="borders.png"/>Original Image  
+    <h2 id="h2">Frame using border Image</h2>
+</body>
+</html>
