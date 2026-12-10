@@ -1,0 +1,19 @@
+/* Css for a two column layout */
+#head {
+    border-bottom: 3px double black;
+    text-align: center;
+}
+#left {
+    float: left;
+    width: 20%;
+}
+#right {
+    border-left: 3px double grey;
+    float: left;
+    width: 75%;
+}
+#footer {
+    border-top: 3px double grey;
+    clear: both;
+    text-align: center;
+}

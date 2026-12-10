@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation</title>
+    <style>
+        @keyframes anim {
+            0%  {left:0px   ;top:0px}
+            25% {left:100px ;top:0px}
+            50% {left:100px ;top:100px}
+            75% {left:0px   ;top:100px}
+            100% {left:0px  ;top:0px}
+        }
+        #box {
+            position: absolute;
+            border: 1px solid black;
+            background-color: yellow;
+            -webkit-animation: anim 5s linear infinite;
+            animation: anim 5s linear infinite;
+        }
+    </style>
+</head>
+<body>
+    <div id="box">box</div>
+    
+</body>
+</html>

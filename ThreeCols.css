@@ -1,0 +1,31 @@
+/* css for Three Column layout */
+#head {
+    /* background-color: aliceblue; */
+    text-align: center;
+    border-bottom: 5px double black;
+}
+#left {
+    /* background-color: aquamarine; */
+    float: left;
+    width: 20%;
+    padding-left: 1%;
+}
+#center {
+    /* background-color: cadetblue; */
+    float:left;
+    width: 60%;
+    padding-left: 1%;
+}
+#right {
+    /* background-color: beige; */
+    float: left;
+    padding-left: 1%;
+    width: 17%;
+
+}
+#footer {
+    clear: both;
+    border-top: 5px double black;
+    text-align: center;
+    /* background-color: chartreuse; */
+}
